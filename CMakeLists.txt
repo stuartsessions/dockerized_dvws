@@ -18,6 +18,7 @@ add_executable(damn_vulnerable_web_server
     utils.cpp
     session_manager.cpp
     response_handler.cpp
+    construct_array.cpp
 )
 
 option(ENABLE_ASLR "Enable Address Space Layout Randomization (ASLR)" OFF)

@@ -14,6 +14,7 @@
 #include "utils.h"
 #include "error_handling.h"
 #include "session_manager.h"
+#include "construct_array.h"
 
 char SERVER_DIR[200];
 
@@ -123,7 +124,11 @@ void handle_request(int client_socket, const char* request) {
     char* path_with_query = path_start + method_offset;
 
     // Buffer Overflow Vulnerability Preserved
-    char clean_path[200];
+    // char clean_path[200];
+    //ConstructArray ca = ConstructArray(path_with_query);
+    
+    char* clean_path = allocate_memory(path_with_query);
+
     strcpy(clean_path, path_with_query);
 
     char* query = strchr(clean_path, '?');
