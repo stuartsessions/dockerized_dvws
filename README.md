@@ -1,3 +1,7 @@
+## This project was taken from https://github.com/snoopysecurity/damn-vulnerable-web-server
+It has a modified dockerfile and funcitonality to test Veracode SAST
+
+
 ### Damn Vulnerable Web Server
 
 Vulnerable Web Server written in C++
